@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eufonias del Magdalena</title>
+
+    <link rel="icon" type="image/x-icon" href="img/logo_eufonias.jpeg" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="index.js"></script>
+  </head>
+  <body>
+    <!--Menu-->
+    <nav class="navbar navbar-expand-lg navbar-custom shadow-sm sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+          <div class="logo-container d-inline-block">
+            <img src="img/logo_eufonias.jpeg" alt="Logo" class="logo-navbar" />
+          </div>
+          <span class="brand-text">Eufonías del Magdalena</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#inicio">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#nosotras">Nosotras</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#productos">Productos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#impacto">Impacto</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#historias">Blog</a>
+            </li>
+          </ul>
+          <a href="#" class="btn btn-catalogo ms-lg-4 mt-3 mt-lg-0 shadow-sm"
+            >Contacto</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!--Carrusel-->
+    <section id="inicio" class="container-fluid p-0">
+      <div
+        id="carruselEufonias"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators custom-indicators">
+          <button
+            type="button"
+            data-bs-target="#carruselEufonias"
+            data-bs-slide-to="0"
+            class="active"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carruselEufonias"
+            data-bs-slide-to="1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carruselEufonias"
+            data-bs-slide-to="2"
+          ></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="overlay-modern"></div>
+            <video
+              playsinline
+              autoplay
+              muted
+              loop
+              class="carousel-modern-video"
+            >
+              <source src="img/ProductoVaso.mp4" type="video/mp4" />
+            </video>
+            <div class="carousel-caption modern-caption">
+              <div class="caption-box shadow-lg">
+                <span class="badge bg-rojo mb-3 px-3 py-2 rounded-pill"
+                  >Especialidad</span
+                >
+                <h1 class="display-2 fw-bold">
+                  Eufonias <br /><span class="text-amarillo">del Magdalena</span>
+                </h1>
+                <p class="lead d-none d-md-block">
+                  Descubre la esencia vibrante del café en cada nota.
+                </p>
+                <div class="mt-4">
+                  <a
+                    href="#productos"
+                    class="btn btn-rojo rounded-pill px-4 py-2"
+                    >Ver Catálogo</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="overlay-modern"></div>
+            <img
+              src="img/EquipoTrabajo.jpeg"
+              class="d-block w-100 carousel-modern-img"
+              alt="Cosecha"
+            />
+            <div class="carousel-caption modern-caption">
+              <div class="caption-box shadow-lg">
+                <h1 class="display-2 fw-bold text-white">
+                  Sabor con <br /><span class="text-amarillo">Identidad</span>
+                </h1>
+                <p class="lead d-none d-md-block">
+                  Cultivado por manos expertas de mujeres cafeteras.
+                </p>
+                <div class="mt-4">
+                  <a
+                    href="#nosotras"
+                    class="btn btn-outline-light rounded-pill px-4 py-2"
+                    >Nuestra Historia</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="overlay-modern"></div>
+            <img
+              src="img/cafe.png"
+              class="d-block w-100 carousel-modern-img"
+              alt="Tradición"
+            />
+            <div class="carousel-caption modern-caption">
+              <div class="caption-box shadow-lg border-verde">
+                <h1 class="display-1 fw-bold">
+                  Tradición <br /><span class="text-verde">Viva</span>
+                </h1>
+                <p class="lead d-none d-md-block">
+                  El proceso artesanal capturado en cada grano.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carruselEufonias"
+          data-bs-slide="prev"
+        >
+          <i class="bi bi-chevron-left fs-1"></i>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carruselEufonias"
+          data-bs-slide="next"
+        >
+          <i class="bi bi-chevron-right fs-1"></i>
+        </button>
+      </div>
+    </section>
+
+    <!--Propósito-->
+    <section class="seccion-proposito py-5">
+      <div class="container py-lg-5">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <h6 class="text-uppercase fw-bold text-rojo mb-3">
+              Café cultivado con propósito
+            </h6>
+            <h2 class="display-4 fw-bold mb-4">
+              Liderazgo que <span class="text-rojo">trasciende</span>
+            </h2>
+            <p class="lead text-muted mb-5">
+              Eufonías del Magdalena produce café de alta calidad, impulsando el
+              <strong>liderazgo femenino</strong> y el desarrollo sostenible en
+              las comunidades rurales.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#productos" class="btn btn-proposito-primario"
+                >Conoce nuestros productos</a
+              >
+
+              <a href="#nosotras" class="btn btn-proposito-secundario"
+                >Nuestra historia</a
+              >
+            </div>
+          </div>
+          <div class="col-lg-6 text-center mt-5 mt-lg-0">
+            <div class="img-wrapper shadow-lg">
+              <img
+                src="img/EquipoTrabajo.jpeg"
+                alt="Impacto"
+                class="img-fluid rounded-4 img-flotante"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Mision, Visión-->
+    <section id="nosotras" class="py-5 bg-light">
+      <div class="container py-5">
+        <div class="text-center mb-5">
+          <h6 class="text-uppercase fw-bold text-rojo">Nuestra Esencia</h6>
+          <h2 class="display-5 fw-bold">Sobre Nosotras</h2>
+          <div class="divider-rojo mx-auto"></div>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-5">
+            <div class="card-nosotras-roja h-100 shadow-sm p-4 text-center">
+              <div class="icon-circle-rojo mx-auto mb-3">☕</div>
+              <h3 class="fw-bold text-rojo">Misión</h3>
+              <p class="text-muted">
+                La Asociación de Mujeres Cafeteras “Eufonías del Magdalena”
+                tiene como misión promover el desarrollo integral de sus
+                asociadas mediante el fortalecimiento de actividades
+                agropecuarias y agroindustriales, fomentando la capacitación, la
+                tecnificación y la comercialización de sus productos. A través
+                del trabajo solidario y el liderazgo femenino, la asociación
+                impulsa iniciativas productivas sostenibles que contribuyen al
+                bienestar social y económico de las mujeres cafeteras, de sus
+                familias y de la comunidad. Nuestro compromiso es fortalecer las
+                capacidades de las productoras, generar oportunidades de
+                crecimiento y promover un desarrollo rural responsable con el
+                medio ambiente y con el futuro de nuestro territorio.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-5">
+            <div class="card-nosotras-roja h-100 shadow-sm p-4 text-center">
+              <div class="icon-circle-rojo mx-auto mb-3">🚀</div>
+              <h3 class="fw-bold text-rojo">Visión</h3>
+              <p class="text-muted">
+                Para el año 2035, la Asociación de Mujeres Cafeteras “Eufonías
+                del Magdalena” será reconocida a nivel regional y nacional como
+                una organización líder en el empoderamiento de las mujeres
+                rurales. La asociación se destacará por la producción sostenible
+                de café y otros productos agrícolas, por la calidad de sus
+                procesos agroindustriales y por su aporte al fortalecimiento del
+                emprendimiento femenino. Asimismo, será un referente de
+                desarrollo social, económico y ambiental en el territorio,
+                contribuyendo a mejorar las oportunidades y la calidad de vida
+                de las comunidades rurales.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section id="productos" class="py-5 section-catalogo">
+  <div class="container py-4">
+    
+    <div class="text-center mb-5 revelar-abajo">
+      <h6 class="text-uppercase fw-bold text-rojo mb-2 tracking-wide">Calidad de Origen</h6>
+      <h2 class="display-5 fw-bold title-catalogo">
+        Nuestros <span class="text-rojo">Productos</span>
+      </h2>
+      <div class="divider-rojo mx-auto"></div>
+    </div>
+
+    <div class="row g-3 mb-5 justify-content-between align-items-center revelar-abajo delay-200">
+      <div class="col-md-5">
+        <div class="search-box">
+          <i class="bi bi-search search-icon"></i>
+          <input type="text" id="inputBuscar" class="form-control input-custom" placeholder="Buscar producto (ej: café, colinos)...">
+        </div>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <div class="filter-group" id="contenedorFiltros">
+          <button class="btn btn-filter active" data-categoria="todos">Todos</button>
+          <button class="btn btn-filter" data-categoria="semillas">Semillas / Plántulas</button>
+          <button class="btn btn-filter" data-categoria="cafe">Café y anchetas</button>
+          <button class="btn btn-filter" data-categoria="artesanias">Artesanías</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="catalogo-carrusel" role="region" aria-label="Carrusel de productos">
+      <button type="button" id="productosAnterior" class="catalogo-flecha catalogo-flecha-anterior" aria-label="Ver productos anteriores" aria-controls="gridProductos" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <div class="id-grid-productos catalogo-pista" id="gridProductos" tabindex="0" aria-label="Productos; usa las flechas o desliza para navegar"></div>
+      <button type="button" id="productosSiguiente" class="catalogo-flecha catalogo-flecha-siguiente" aria-label="Ver más productos" aria-controls="gridProductos" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+      <span id="estadoProductos" class="visually-hidden" aria-live="polite"></span>
+    </div>
+
+  </div>
+</section>
+    
+    <!-- Impacto -->
+    <section
+      id="impacto"
+      class="py-5"
+      style="background: #0a0a0a; overflow: hidden"
+    >
+      <div class="container py-5">
+        <div class="row g-4 text-center">
+          <div class="col-md-4">
+            <div class="stat-card" data-tilt>
+              <div class="stat-icon text-rojo mb-3">
+                <i class="bi bi-gender-female"></i>
+              </div>
+              <div class="stat-value text-rojo" data-val="50">0</div>
+              <p class="stat-label">Mujeres Liderando</p>
+              <div class="stat-bar bg-rojo mx-auto"></div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="stat-card" data-tilt>
+              <div class="stat-icon text-amarillo mb-3">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <div class="stat-value text-amarillo" data-val="100">0</div>
+              <p class="stat-label">Familias Beneficiadas</p>
+              <div class="stat-bar bg-amarillo mx-auto"></div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="stat-card" data-tilt>
+              <div class="stat-icon text-verde mb-3">
+                <i class="bi bi-leaf-fill"></i>
+              </div>
+              <div class="stat-value text-verde" data-val="100">0</div>
+              <p class="stat-label">Sostenibilidad %</p>
+              <div class="stat-bar bg-verde mx-auto"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Modal Block and Cultura-->
+    <section id="historias" class="py-5 bg-light">
+      <div class="container py-5">
+        <div class="row mb-5 align-items-center">
+          <div class="col-md-7">
+            <h6
+              class="text-uppercase fw-bold text-rojo mb-2"
+              style="letter-spacing: 3px"
+            >
+              Cultura Cafetera
+            </h6>
+            <h2 class="display-4 fw-bold">
+              Crónicas del <span class="text-verde">Magdalena</span>
+            </h2>
+            <p class="text-muted lead">
+              Cada grano cuenta una historia de esfuerzo, tierra y tradición.
+            </p>
+          </div>
+          <div class="col-md-5 text-md-end d-none d-md-block">
+            <div class="divider-rojo ms-auto"></div>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="story-entry h-100"
+              onclick="cargarContenido('proceso')"
+              data-bs-toggle="modal"
+              data-bs-target="#modalHistoria"
+            >
+              <div class="story-thumb">
+                <img
+                  src="img/MataDeCafe.jpeg"
+                  alt="Proceso"
+                  class="img-fluid"
+                />
+                <div class="story-overlay-gradient"></div>
+                <span class="story-category bg-rojo text-white">Proceso</span>
+              </div>
+              <div class="story-content p-4">
+                <h3 class="h4 fw-bold">Del grano a la taza</h3>
+                <p class="text-muted small">
+                  Un viaje sensorial desde las laderas del Magdalena hasta tu
+                  mesa.
+                </p>
+                <div class="story-footer">
+                  <span class="btn-read"
+                    >Leer historia <i class="bi bi-plus-circle-fill ms-2"></i
+                  ></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="story-entry h-100"
+              onclick="cargarContenido('liderazgo')"
+              data-bs-toggle="modal"
+              data-bs-target="#modalHistoria"
+            >
+              <div class="story-thumb">
+                <img
+                  src="img/EquipoTrabajo.jpeg"
+                  alt="Liderazgo"
+                  class="img-fluid"
+                />
+                <div class="story-overlay-gradient"></div>
+                <span class="story-category bg-rojo text-white">Liderazgo</span>
+              </div>
+              <div class="story-content p-4">
+                <h3 class="h4 fw-bold">Mujeres Cafeteras</h3>
+                <p class="text-muted small">
+                  El liderazgo femenino que está transformando el campo
+                  colombiano.
+                </p>
+                <div class="story-footer">
+                  <span class="btn-read"
+                    >Leer historia <i class="bi bi-plus-circle-fill ms-2"></i
+                  ></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-12">
+            <div
+              class="story-entry h-100"
+              onclick="cargarContenido('sostenibilidad')"
+              data-bs-toggle="modal"
+              data-bs-target="#modalHistoria"
+            >
+              <div class="story-thumb">
+                <img
+                  src="img/LogoRediseno.jpeg"
+                  alt="Sostenibilidad"
+                  class="img-fluid"
+                />
+                <div class="story-overlay-gradient"></div>
+                <span class="story-category bg-rojo text-white"
+                  >Sostenibilidad</span
+                >
+              </div>
+              <div class="story-content p-4">
+                <h3 class="h4 fw-bold">Café Responsable</h3>
+                <p class="text-muted small">
+                  Técnicas de cultivo que protegen nuestra biodiversidad local.
+                </p>
+                <div class="story-footer">
+                  <span class="btn-read"
+                    >Leer historia <i class="bi bi-plus-circle-fill ms-2"></i
+                  ></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Modal para Historias -->
+    <div class="modal fade" id="modalHistoria" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div
+          class="modal-content border-0 shadow-lg"
+          style="border-radius: 25px"
+        >
+          <div class="modal-header border-0 pb-0">
+            <button
+              type="button"
+              class="btn-close shadow-none"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body p-5 pt-2">
+            <div id="contenido-dinamico"></div>
+          </div>
+          <div class="modal-footer border-0 justify-content-center pb-4">
+            <button
+              type="button"
+              class="btn btn-rojo rounded-pill px-4"
+              data-bs-dismiss="modal"
+            >
+              Cerrar Historia
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sección de Contacto -->
+    <section
+      id="contacto"
+      class="py-5 position-relative"
+      style="background: #1a1a1a; overflow: hidden"
+    >
+      <div class="blob-bg-rojo"></div>
+      <div class="blob-bg-verde"></div>
+
+      <div class="container py-5 position-relative" style="z-index: 2">
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="contact-glass-card">
+              <div class="row g-0">
+                <div
+                  class="col-md-5 bg-rojo p-5 text-white d-flex flex-column justify-content-center border-radius-custom"
+                >
+                  <h2 class="fw-bold mb-4">¡Hablemos!</h2>
+                  <p class="mb-5 opacity-75">
+                    Si deseas comprar café o conocer más sobre nuestra
+                    asociación, escríbenos. Te responderemos lo más pronto
+                    posible ☕
+                  </p>
+
+                  <div class="d-flex align-items-center mb-4">
+                    <div class="icon-box-white me-3">
+                      <i class="bi bi-geo-alt"></i>
+                    </div>
+                    <span>
+                      Calle 4 No 8-27 Barrio la Floresta, Gigante-Huila</span
+                    >
+                  </div>
+                  <div class="d-flex align-items-center mb-4">
+                    <div class="icon-box-white me-3">
+                      <i class="bi bi-whatsapp"></i>
+                    </div>
+                    <span>+57 3203020044 / 316 7570287</span>
+                  </div>
+                  <div class="d-flex align-items-center">
+                    <div class="icon-box-white me-3">
+                      <i class="bi bi-envelope"></i>
+                    </div>
+                    <span> eufoniasdelmagdalena@gmail.com </span>
+                  </div>
+                </div>
+
+                <div class="col-md-7 p-5 bg-white border-radius-right">
+                  <form id="formContacto" novalidate>
+                    <input type="hidden" name="_subject" value="Nueva solicitud desde la web | Eufonías del Magdalena" />
+                    <input type="hidden" name="_template" value="table" />
+                    <input type="hidden" name="_url" value="https://pag-eufonias-del-magdalena.vercel.app/#contacto" />
+                    <!-- Campo anti-spam: debe permanecer vacío y oculto -->
+                    <div class="d-none" aria-hidden="true">
+                      <label for="campoSitioWeb">No diligenciar</label>
+                      <input type="text" id="campoSitioWeb" name="_honey" tabindex="-1" autocomplete="off" />
+                    </div>
+                    <div class="row g-3">
+                      <div class="col-md-6">
+                        <label class="form-label fw-bold">Nombre</label>
+                        <input
+                          type="text"
+                          class="form-control custom-input"
+                          id="contactoNombre"
+                          name="nombre"
+                          placeholder="Tu nombre"
+                          autocomplete="name"
+                          required
+                        />
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-label fw-bold"
+                          >WhatsApp / Correo</label
+                        >
+                        <input
+                          type="text"
+                          class="form-control custom-input"
+                          id="contactoDatos"
+                          name="whatsapp_o_correo"
+                          placeholder="Cómo te contactamos"
+                          autocomplete="email"
+                          required
+                        />
+                      </div>
+                      <div class="col-md-12">
+                        <label class="form-label fw-bold"
+                          >¿En qué podemos ayudarte?</label
+                        >
+                        <select class="form-select custom-input" id="contactoMotivo" name="motivo_de_consulta" required>
+                          <option value="" selected disabled>Elige una opción</option>
+                          <option>Comprar café (Tostado/Molido)</option>
+                          <option>Compra de Chapolas/Pergamino</option>
+                          <option>Alianzas y Proyectos</option>
+                          <option>Otras consultas</option>
+                        </select>
+                      </div>
+                      <div class="col-md-12">
+                        <label class="form-label fw-bold">Mensaje</label>
+                        <textarea
+                          class="form-control custom-input"
+                          id="contactoMensaje"
+                          name="mensaje"
+                          rows="4"
+                          placeholder="Escribe tu mensaje aquí..."
+                          required
+                        ></textarea>
+                      </div>
+                      <div class="col-md-12 mt-4">
+                        <div id="formFeedback" class="small mb-3" role="status" aria-live="polite"></div>
+                        <button
+                          type="submit"
+                          class="btn btn-rojo w-100 py-3 rounded-pill fw-bold shadow-sm"
+                        >
+                          Enviar mensaje <i class="bi bi-send ms-2"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Footer-->
+    <footer class="footer-moderno">
+      <div class="footer-accent-bar">
+        <div class="bar-item bg-verde"></div>
+        <div class="bar-item bg-amarillo"></div>
+        <div class="bar-item bg-rojo"></div>
+      </div>
+
+      <div class="container pt-5 pb-4">
+        <div class="row g-4 justify-content-between">
+          <div class="col-lg-4 col-md-12 text-center text-lg-start">
+            <div class="footer-logo-wrapper mb-4 mx-auto mx-lg-0">
+              <img
+                src="img/logo_eufonias.jpeg"
+                alt="Eufonías Logo"
+                class="img-fluid rounded-circle"
+              />
+            </div>
+            <h3 class="h4 fw-bold text-white mb-3">
+              Eufonías <span class="text-amarillo">del Magdalena</span>
+            </h3>
+            <p class="footer-description mb-4">
+              Empoderando a las mujeres del campo a través del café de
+              especialidad. Un grano, una historia, una vida transformada.
+            </p>
+            <div
+              class="d-flex gap-3 justify-content-center justify-content-lg-start"
+            >
+              <a href="#" class="social-circle"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="#" class="social-circle"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="#" class="social-circle"
+                ><i class="bi bi-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="col-lg-6 col-md-12">
+            <div class="row">
+              <div class="col-6 col-md-4 mb-4">
+                <h6 class="footer-title">Explora</h6>
+                <ul class="list-unstyled footer-menu">
+                  <li><a href="#inicio">Inicio</a></li>
+                  <li><a href="#nosotras">Historia</a></li>
+                  <li><a href="#productos">Catálogo</a></li>
+                  <li><a href="#impacto">Impacto</a></li>
+                </ul>
+              </div>
+              <div class="col-6 col-md-4 mb-4">
+                <h6 class="footer-title">Valores</h6>
+                <ul class="list-unstyled footer-menu">
+                  <li><a href="#">Sostenibilidad</a></li>
+                  <li><a href="#">Comercio Justo</a></li>
+                  <li><a href="#">Ética Rural</a></li>
+                </ul>
+              </div>
+              <div class="col-12 col-md-4 mb-4">
+                <h6 class="footer-title">Contacto</h6>
+                <p class="footer-info">
+                  <i class="bi bi-geo-alt me-2 text-rojo"></i> Calle 4 No 8-27 Barrio la Floresta, Gigante-Huila
+                </p>
+                <p class="footer-info">
+                  <i class="bi bi-envelope me-2 text-rojo"></i>
+                   eufoniasdelmagdalena@gmail.com 
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr class="footer-divider" />
+
+        <div
+          class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3"
+        >
+          <p class="mb-0">
+            &copy; 2026 Asociación Eufonías. Cosechado con orgullo.
+          </p>
+          <div class="footer-legal">
+            <a href="#">Términos</a>
+            <span class="mx-2">|</span>
+            <a href="#">Privacidad</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
